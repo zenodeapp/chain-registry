@@ -178,10 +178,6 @@
       {
         "address": "https://fetch-rpc.polkachu.com:443",
         "provider": "Polkachu"
-      },
-      {
-        "address": "https://fetchhub-rpc.kleomedes.network",
-        "provider": "Kleomedes"
       }
     ],
     "rest": [
@@ -244,10 +240,6 @@
       {
         "address": "https://fetch.api.pocket.network",
         "provider": "Pocket Network"
-      },
-      {
-        "address": "https://fetchhub-api.kleomedes.network",
-        "provider": "Kleomedes"
       }
     ],
     "grpc": [
